@@ -1,9 +1,12 @@
 # Basic functions
 
-### nis.Create( type, parent )
-_Create, draw and returns [**PANEL**](https://github.com/Nogitsu/NIS/wiki/Panel)_
+### nis.Create( type[string], parent[panel] )
+> type[string] has to be the name of an existing panel class
 
-### nis.PopUp(title, message, type)
+_Create, draw and returns a [**panel**](https://github.com/Nogitsu/NIS/wiki/Panel)_
+
+### nis.PopUp( title[string], message[string], type[string] )
+> type[string] has to be "error" or "info"
 _returns a popup frame which will be shown in the center of the screen_
 
 ### nis.draw()
