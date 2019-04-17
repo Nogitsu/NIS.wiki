@@ -1,7 +1,7 @@
 # Basic functions
 
 ## nis.Create( type, parent )
-_returns [**PANEL**](https://github.com/Nogitsu/NIS/wiki/Panel)_
+_Create, draw and returns [**PANEL**](https://github.com/Nogitsu/NIS/wiki/Panel)_
 
 ## nis.PopUp(title, message, type)
 _returns a popup frame which will be shown in the center of the screen_
