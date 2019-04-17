@@ -1,12 +1,10 @@
-Welcome to the NIS wiki!
-
 # Basic functions
 
 ## nis.Create( type, parent )
-returns [**PANEL**](https://github.com/Nogitsu/NIS/wiki/Panel)
+_returns [**PANEL**](https://github.com/Nogitsu/NIS/wiki/Panel)_
 
 ## nis.PopUp(title, message, type)
-returns a popup frame which will be shown in the center of the screen
+_returns a popup frame which will be shown in the center of the screen_
 
 ## nis.draw()
 _Needs to be placed in love.draw()_
